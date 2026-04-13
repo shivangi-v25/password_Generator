@@ -1,3 +1,14 @@
-password Generatoring application with React
+# Password Generator
 
-7ab43406ff319717dc9ca3adee780182a0d97743
+A password generating application built using React and Vite.
+
+## Tech Stack
+
+- React
+- Vite
+
+## Features
+
+- Generate secure passwords
+- Fast performance with Vite
+- Modern UI
