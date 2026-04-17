@@ -3,18 +3,18 @@
 A modern and responsive password generator built using React and Vite. This application allows users to generate strong, secure, and customizable passwords based on selected criteria.
 
 🚀 Features  
-🔢 Set password length
-🔠 Include uppercase & lowercase letters
-🔣 Add numbers and special characters
-🔄 Instant password generation
-📋 Copy to clipboard functionality
+🔢 Set password length  
+🔠 Include uppercase & lowercase letters  
+🔣 Add numbers and special characters  
+🔄 Instant password generation  
+📋 Copy to clipboard functionality  
 📱 Fully responsive UI
 
 🛠️ Tech Stack
 
-React
-Vite
-JavaScript (ES6+)
+React  
+Vite  
+JavaScript (ES6+)  
 CSS / Tailwind
 
 📌 How it Works
